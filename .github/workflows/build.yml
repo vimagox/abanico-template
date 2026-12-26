@@ -29,7 +29,7 @@ jobs:
             distribution: temurin
             package: jdk
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       # The JDK the build compiles and tests with (a Gradle toolchain, found by its JAVA_HOME_<n>_X64)...
       - uses: actions/setup-java@v5
         with:
